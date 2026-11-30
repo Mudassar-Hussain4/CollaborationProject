@@ -1,0 +1,7 @@
+Testing Types:
+- Unit Testing
+- Integration Testing
+- System Testing
+
+Purpose:
+Verifying software quality, functionality, and reliability.
