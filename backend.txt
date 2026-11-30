@@ -1,0 +1,7 @@
+Backend Technologies:
+- Node.js
+- Express.js
+- Database Integration
+
+Purpose:
+Handling server-side logic, APIs, and database operations.
