@@ -1,0 +1,7 @@
+Frontend Technologies:
+- HTML
+- CSS
+- JavaScript
+
+Purpose:
+Developing the user interface and client-side functionality.
